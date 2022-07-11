@@ -9,7 +9,7 @@ Here's how to use:
 5. Create groups
 6. Pick staff
 7. Assign competitors
-8. Print scorecards
+8. Print scorecards with [AGE](https://goosly.github.io/AGE/)
 9. Start competition with wca-live, enter results
 10. Open Round 2, *press synchronize*. This creates empty results in the WCIF to work with
 11. Refresh Delegate Dashboard to reimport the comp. DD will recognize who has advanced to the next round.
